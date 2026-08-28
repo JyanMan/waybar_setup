@@ -1,0 +1,88 @@
+/* --- Global Styles --- */
+* {
+  font-family: "Font Awesome 7 Regular", 
+               sans-serif;
+  font-size: 13px;
+  min-height: 0;
+  padding-right: 0px;
+  padding-left: 0px;
+  padding-bottom: 0px;
+}
+
+#waybar {
+  background-color: rgba(40, 40, 40, 0.4);
+  /** color: #a89984; **/
+  margin: 5px;           /* equal margin all around */
+  margin-left: 5px;      /* or specific side */
+  margin-right: 5px;
+  margin-top: 5px;
+  margin-bottom: 0;      /* if you want it flush at the bottom */
+  border-radius: 20px;    /* rounded corners */
+}
+
+#workspaces {
+  background-color: rgba(80, 73, 69, 0.5);
+  /** color: #ebdbb2; **/
+  /** background-color: #a89984; **/
+  /** color: #282828; **/
+  border-radius: 5px;
+  margin: 2px;
+}
+
+#workspaces button {
+  border-radius: 5px; /* Workspaces buttons are always rounded */
+  padding: 0.3rem 0.6rem;
+  color: #ebdbb2;
+  background: transparent;
+  transition: all 0.2s ease-in-out;
+  border: none;
+  outline: none;
+}
+
+#workspaces button.active {
+  /** background-color: #d5c4a1;**/
+  background-color: rgba(80, 73, 69, 0.8);
+  color: #ebdbb2;
+  box-shadow: inset 0 0 0 1px rgba(215, 153, 33, 0.2);
+}
+
+#window {
+  /** background-color: #458588; **/
+  padding-left: 5px;
+  padding-right: 5px;
+  /** color: #ebdbb2; **/
+  color: #ebdbb2;
+  border-radius: 5px;
+  margin: 2px;
+}
+
+#mpd,
+#idle_inhibitor,
+#pulseaudio,
+#network,
+#power-profiles-daemon,
+#cpu,
+#memory,
+#temperature,
+#backlight,
+#keyboard-state,
+#language,
+#battery,
+#battery#bat2,
+#tray,
+#power {
+  background-color: rgba(80, 73, 69, 0.5);
+  color: #ebdbb2;
+  border-radius: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+#clock {
+  /** background-color: #458588; **/
+  background-color: rgba(69, 133, 136, 0.4);
+  color: #ebdbb2;
+  border-radius: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+}

@@ -19,20 +19,19 @@
         "clock",
     ],
     "modules-right": [
-        "mpd",
-        "idle_inhibitor",
+        // "mpd",
+        // "idle_inhibitor",
         "pulseaudio",
         "network",
         "power-profiles-daemon",
-        "cpu",
-        "memory",
+        // "cpu",
+        // "memory",
         "temperature",
         "backlight",
-        "keyboard-state",
-        "niri/language",
+        // "keyboard-state",
+        // "niri/language",
         "battery",
-        "battery#bat2",
-        "tray",
+        // "tray",
         "custom/power"
     ],
     // Modules configuration
@@ -40,15 +39,16 @@
         "disable-scroll": true,
         "all-outputs": true,
         "warp-on-scroll": false,
+        "format": "{icon}",
         "format-icons": {
-            // "1": "",
-            // "2": "",
-            // "3": "",
-            // "4": "",
-            // "5": "",
-            // "urgent": "",
-            // "focused": "",
-            // "default": ""
+            "1": "",
+            "2": "",
+            "3": "",
+            "4": "",
+            "5": "",
+            "urgent": "",
+            "focused": "",
+            "default": ""
         }
     },
     "keyboard-state": {
@@ -156,9 +156,6 @@
         // "format-good": "", // An empty format will hide the module
         // "format-full": "",
         "format-icons": ["", "", "", "", ""]
-    },
-    "battery#bat2": {
-        "bat": "BAT2"
     },
     "power-profiles-daemon": {
       "format": "{icon}",
